@@ -139,6 +139,7 @@ Helpful tools for manipulating text
 - [Roam](https://roamresearch.com) | ![macOS](icons/icons8-mac-client.png)
 - [Notability](https://notability.com) - cross platform note taking app | ![macOS](icons/icons8-mac-client.png) ![iOS](icons/icons8-iphone.png)
 - [Notion](https://www.notion.so) | ![macOS](icons/icons8-mac-client.png) ![iOS](icons/icons8-iphone.png) ![web](icons/icons8-web-16.png) | Ep. 143
+- [ReMynd](https://remyndai.com) - local photographic memory for you and your AI agents | ![macOS](icons/icons8-mac-client.png)
 
 ## Window Managers
 
